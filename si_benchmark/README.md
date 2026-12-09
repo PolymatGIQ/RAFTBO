@@ -86,4 +86,4 @@ The kMC simulator (`kmc/kmc_raft.py`) was written by Dr. Nicholas Ballard. Its h
 changes made for this benchmark.
 
 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0
-International License (CC BY-NC-ND 4.0). See `LICENSE`.
+International License (CC BY-NC-ND 4.0). See `LICENSE` in the repository root.
