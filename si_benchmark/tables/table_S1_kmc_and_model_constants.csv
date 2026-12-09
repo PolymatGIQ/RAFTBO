@@ -1,0 +1,15 @@
+parameter,unit,kMC (virtual reactor),analytical model (starting value)
+k_d (AIBN decomposition),s^-1,5.35 × 10^-4,same
+f (initiator efficiency),,0.6,"0.5 (refit, 0.3 to 0.7)"
+k_i (initiation),L mol^-1 s^-1,1680,not in model
+k_p (propagation),L mol^-1 s^-1,1624,same
+k_t (termination),L mol^-1 s^-1,3.61 × 10^7,"same (refit through ω, 0.1 to 15)"
+f_c (share of termination by combination),,0.32,"0.5 (refit, 0 to 0.8)"
+C_tr (main RAFT equilibrium),,140,"40 (refit, 1 to 200)"
+k_add (addition to macro-RAFT agent) = 2C_trk_p,L mol^-1 s^-1,4.55 × 10^5,not in model
+"k_frag (fragmentation, per arm)",s^-1,1 × 10^5,not in model
+"k_add,0 (addition to initial RAFT agent)",L mol^-1 s^-1,= k_add,not in model
+"k_frag,0 (back to initial agent / to leaving group)",s^-1,1 × 10^5 / 5 × 10^5,not in model
+C_M (transfer to monomer),,5.1 × 10^-5,not in model
+C_S (transfer to toluene),,5.61 × 10^-4,not in model
+"C_S,deg (degradative transfer to toluene)",,1.0 × 10^-3,not in model

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+.venv/
+reference/big_data/
+results/check*

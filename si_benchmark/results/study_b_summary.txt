@@ -1,0 +1,83 @@
+Study B: 30 seeds, strategies PCINN, NN, GP-out, GP-obj, Random
+HV as a share of the reference-set maximum (0.4429, normalized units)
+
+Median HV share by number of experiments:
+strategy  PCINN     NN  GP-out  GP-obj  Random
+n                                             
+4         0.249  0.249   0.249   0.249   0.249
+6         0.506  0.313   0.300   0.315   0.278
+8         0.670  0.373   0.464   0.428   0.309
+10        0.717  0.441   0.595   0.478   0.323
+12        0.744  0.466   0.697   0.537   0.335
+14        0.765  0.524   0.718   0.588   0.349
+16        0.790  0.536   0.754   0.653   0.389
+18        0.806  0.555   0.771   0.675   0.405
+20        0.828  0.622   0.792   0.716   0.425
+22        0.838  0.648   0.798   0.732   0.426
+24        0.844  0.664   0.804   0.741   0.447
+
+PCINN win rate (share of seeds with higher HV; ties count half):
+other  GP-obj  GP-out    NN  Random
+n                                  
+4        0.50    0.50  0.50     0.5
+6        0.93    0.87  0.90     1.0
+8        1.00    0.93  1.00     1.0
+10       0.97    0.83  1.00     1.0
+12       0.93    0.80  0.97     1.0
+14       0.93    0.77  0.93     1.0
+16       1.00    0.80  0.97     1.0
+18       1.00    0.77  0.97     1.0
+20       0.97    0.83  1.00     1.0
+22       0.97    0.80  0.97     1.0
+24       0.97    0.80  0.90     1.0
+
+Paired Wilcoxon signed-rank test of the HV, PCINN against each strategy (two-sided p):
+other   GP-obj   GP-out       NN   Random
+n                                        
+4          nan      nan      nan      nan
+6      3.9e-07  9.2e-06  5.3e-06  1.9e-09
+8      1.9e-09  4.7e-08  1.9e-09  1.9e-09
+10     3.7e-09  1.7e-06  1.9e-09  1.9e-09
+12     9.3e-09  8.9e-05  3.7e-09  1.9e-09
+14     9.3e-09  3.1e-04  1.3e-08  1.9e-09
+16     1.9e-09  3.1e-04  9.3e-09  1.9e-09
+18     1.9e-09  5.1e-04  3.7e-09  1.9e-09
+20     9.3e-09  1.2e-03  1.9e-09  1.9e-09
+22     6.9e-07  9.5e-04  1.9e-08  1.9e-09
+24     8.3e-07  1.9e-03  2.6e-07  1.9e-09
+
+Experiments to reach 80 % of the maximum HV (median over the seeds that reached it; seeds reaching it):
+          median  count
+strategy               
+PCINN       18.0  25/30
+NN          22.0   3/30
+GP-out      20.0  17/30
+GP-obj      22.0   5/30
+Random       NaN   0/30
+
+Experiments to reach 90 % of the maximum HV (median over the seeds that reached it; seeds reaching it):
+          median count
+strategy              
+PCINN        NaN  0/30
+NN           NaN  0/30
+GP-out      24.0  1/30
+GP-obj       NaN  0/30
+Random       NaN  0/30
+
+Best true F and Rate found in 24 experiments (median over seeds); reference set: best F 0.141, best Rate 106.5:
+          best_F  best_Rate
+strategy                   
+PCINN      0.241     96.999
+NN         0.241     98.700
+GP-out     0.277     96.485
+GP-obj     0.280     91.946
+Random     0.296     58.783
+
+Exploration (proposed experiments, mean over seeds): share with true X < 0.05, share of near-repeats (< 0.02 from an earlier point in the unit box), median distance to the nearest earlier point, random fallback picks per run, run time (min):
+          low_X  near_repeat  nn_dist  fallback  run_min
+strategy                                                
+PCINN     0.280        0.023    0.112     0.000   58.378
+NN        0.632        0.015    0.168     0.000    3.085
+GP-out    0.475        0.015    0.153     0.000    2.575
+GP-obj    0.278        0.003    0.247     0.067    1.150
+Random    0.187        0.003    0.256     0.000    0.511
